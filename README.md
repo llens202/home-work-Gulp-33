@@ -33,5 +33,4 @@
 ### 2. Клонування репозиторію
 Склонуйте проєкт на свій комп'ютер та перейдіть у папку проєкту:
 ```bash
-git clone https://github.com/llens202/home-work-Gulp-33/tree/mainї ,  https://llens202.github.io/home-work-Gulp-33/
-cd HOME-WORK-GULP-33
+git clone https://github.com/llens202/home-work-Gulp-33 , https://llens202.github.io/home-work-Gulp-33/
