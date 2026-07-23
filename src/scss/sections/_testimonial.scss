@@ -1,0 +1,185 @@
+.testimonial {
+    margin-top: 60px;
+        
+&__card {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    border-radius: 12px;
+     margin: 0 auto;
+     overflow: hidden; 
+
+     @media (max-width: map-get($breakpoints, tablet)) {
+        grid-template-columns: 1fr;
+     }
+    
+}
+
+&__content {
+  background-color: #f3f3fc;
+  padding: 30px 30px 30px;
+}
+
+
+&__label {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 100%;
+    text-transform: uppercase;
+    color: #24a3ff;
+    margin-bottom: 5px;
+
+      &::after {
+        content: ">";
+        
+    }
+}
+
+&__quote {
+    font-weight: 700;
+    font-size: 38px;
+    line-height: 100%;
+    background: linear-gradient(90.13deg, #F0145A 0.84%, #EF8080 99.96%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    width: fit-content;
+    margin-bottom: 30px;
+
+    @media (max-width: map-get($breakpoints, mobile))  {
+            overflow-wrap: anywhere; // Дозволяє переносити слова на новий рядок, якщо вони не поміщаються
+            font-size: 30px;
+    }
+}
+
+&__author {
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        margin-bottom: 6px;
+        color: #b3b3ba;
+
+      
+
+}
+
+&__position {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+    // padding-bottom: 30px;
+    color: rgba(179, 179, 186, 1);
+
+}// ... ваші попередні стилі для __card, __media тощо ...
+
+  &__pagination {
+    display: flex;
+    justify-content: center; // Центрує точки по горизонталі під карткою
+    gap: 15px;               // Робить відступи між точками
+    padding-top: 30px;       // Відступ від картки до точок
+  }
+
+  &__dot {
+    width: 16px;             // Діаметр точки
+    height: 16px;
+    border-radius: 50%;      // Робить елемент круглим
+    background-color: #24a3ff; 
+    opacity: 20%;            // Неактивні точки робимо напівпрозорими
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+
+    // Спеціальний BEM-модифікатор для активної точки (додається другим класом)
+    &-active {
+      width: 16px;             // Діаметр точки
+      height: 16px;
+      border-radius: 50%;
+      background: rgba(36, 163, 255, 1);
+      cursor: pointer;
+    }
+
+    &:hover {
+      opacity: 0.6;          // Ефект при наведенні
+    }
+
+  }
+   
+
+  // .photo-tablet {
+  //   display: none; /* Скрываем изображение по умолчанию */
+  // }
+
+
+  //  .photo-desktop {
+     
+  //  }
+
+   .testimonial__img {
+    width: 100%;
+    height: auto;
+   }
+
+  .photo-desktop-hd { display: block; }
+.photo-desktop-sd,
+.photo-tablet-hd,
+.photo-tablet-sd,
+.photo-mobile     { display: none; }
+
+   @media (max-width: map-get($breakpoints, desktop-lg)) {
+          .photo-desktop-hd {display: block;}
+            .photo-desktop-sd {display: none;}
+            .photo-tablet-hd {display: none;}
+            .photo-tablet-sd {display: none;}
+            .photo-mobile {display: none;} 
+   }
+
+    
+
+   @media (max-width: map-get($breakpoints, desktop)) {
+            .photo-desktop-hd {display: block;}
+            .photo-desktop-sd {display: none;}
+            .photo-tablet-hd {display: none;}
+            .photo-tablet-sd {display: none;}
+            .photo-mobile {display: none;} 
+        }
+
+        @media (max-width: map-get($breakpoints, desktop)) {
+            .photo-desktop-hd {display: none;}
+            .photo-desktop-sd {display: block;}
+            .photo-tablet-hd {display: none;}
+            .photo-tablet-sd {display: none;}
+            .photo-mobile {display: none;}
+
+        }
+
+      @media (max-width: map-get($breakpoints, tablet-lg)) {
+            .photo-desktop-hd {display: none;}
+            .photo-desktop-sd {display: none;}
+            .photo-tablet-hd {
+              display: block;
+            width:400px;
+            }
+            .photo-tablet-sd {display: none;}
+            .photo-mobile {display: none;}   
+          }
+        
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            .photo-desktop-hd {display: none;}
+            .photo-desktop-sd {display: none;}
+            .photo-tablet-hd {display: none;}
+            .photo-tablet-sd {display: block;}
+            .photo-mobile {display: none;}
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            .photo-desktop-hd {display: none;}
+            .photo-desktop-sd {display: none;}
+            .photo-tablet-hd {display: none;}
+            .photo-tablet-sd {display: none;}
+            .photo-mobile {
+              display: block;
+              width: 100%;}
+        }
+
+      }
+
+

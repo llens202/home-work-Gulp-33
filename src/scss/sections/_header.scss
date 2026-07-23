@@ -1,0 +1,301 @@
+.header {
+    z-index: 2;
+    @media (max-width: map-get($breakpoints, mobile)) {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    &__content {
+        display: grid; 
+        grid-template-areas: 
+            "logo contacts"
+            "logo menu";
+            padding-top: 50px;
+
+
+            @media (max-width: map-get($breakpoints, tablet)){
+                  grid-template-areas: 
+                        "contacts"
+                        "logo"
+                        "menu";
+            }
+
+            @media (max-width: map-get($breakpoints, mobile)){
+                grid-template-areas: 
+                        "contacts contacts"
+                        "logo hamburger"
+                        ;
+                        padding-top: 0;
+            }
+       }
+            
+
+    &__logo {
+        display: flex;
+        width: fit-content;
+        grid-area: logo;
+        height: fit-content;
+        font-family: Montserrat;
+        font-size: 36px;
+        gap: 4px;
+
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            // width: 70px;
+            margin-top: 15px;
+            margin-bottom: 0;
+
+            img {
+                width: 100%;
+            }
+        }
+        // .services-text {
+        //       @media (max-width: map-get($breakpoints, mobile)) {
+        //            width: 100%;
+        //    }
+        // }
+
+.lo {
+    @media (max-width: map-get($breakpoints, mobile)) {
+        width: 69px;
+        height: 32px;
+}
+
+    }
+
+    .slash {
+        width: 21px;
+        height: 47px;
+
+         @media (max-width: map-get($breakpoints, mobile)) {
+            width: 11px;
+            height: 26px;
+         }
+
+    }
+
+    .services-text {
+        font-size: 36px;
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            font-size: 20px;
+            transform: translateY(-2px);
+        }
+    }
+
+    }
+
+    
+    &__contacts {
+        width: fit-content;
+        margin-left:auto;
+        grid-area: contacts;
+        display: flex;
+        margin-bottom: 16px;
+
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            margin-left: initial;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            background-color: #F5F5FA33;
+            
+            padding: {
+                top: 10px;
+                bottom: 10px;
+                left: 15px;
+                right: 15px;
+            };
+
+            width: 100%;
+            box-sizing: content-box;
+            margin-left: -15px;
+            margin-bottom: 0;
+        }
+
+    }
+
+    &__menu {
+        width: fit-content;
+        margin-left:auto;
+        grid-area: menu;
+        height: fit-content;
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            margin-left: initial;
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)){
+            display: none;
+       }
+    }
+
+     &__menu-link {
+        transition: color 0.5s ease; // 2. Анимируем color, а не background-color
+
+            &:hover {
+                color: #f0145a; // Станет розовым
+            }
+    }
+
+    
+    &__hamburger {
+        display: none;
+        height: 32px;
+        width: 32px;
+        grid-area: hamburger;
+        margin-left:auto;
+        align-items: center;
+        justify-content: center;
+        margin-top: 12.5px;
+        
+       @media (max-width: map-get($breakpoints, mobile)){
+            display: flex;
+       }
+
+       div {
+           width: 18px;
+           height: 14px;
+           border-top: 2.5px solid white;
+           border-bottom: 2.5px solid white;
+           position: relative;
+           display: flex;
+           align-items: center;
+
+           &::after {
+            content: '';
+            background-color: white;
+            width: 18px;
+            height: 2px;
+            position:absolute;
+
+           }
+
+       }
+    }
+
+&__languages {
+    display: flex;
+    @include headerDot;
+}
+
+&__language {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    color: white;
+    width: 33px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: none;
+   
+
+
+    &--active {
+       background-color:#f0145a;
+       border-radius: 8px;
+       pointer-events: none;
+ }
+
+    &:hover {
+        background-color: #f0145a;
+        transition: background-color 0.5s ease;
+    }
+}
+
+
+&__address {
+    font-style: normal;
+    @include headerDot;
+
+     @media (max-width: map-get($breakpoints, mobile)) {
+            display: none;
+        }
+}
+
+&__callback {
+    font-weight: 700;
+    font-size: 16px;
+    color: white;
+    @include headerDot;
+
+    @media (max-width: map-get($breakpoints, mobile)) {
+            margin-left: auto;
+        }
+    
+    
+
+}
+&__fb {
+    @media (max-width: map-get($breakpoints, mobile)) {
+            display: none;
+        }
+}
+
+&__menu-list {
+    display: flex; 
+    gap: 15px;
+}
+
+&__menu-item {}
+
+&__menu-link {
+    font-weight: 700;
+    font-size: 16px;
+    color:  #ffffff;
+
+    }
+
+&__link--active {
+    color: #f0145a;
+    border-bottom: 2px solid #f0145a;
+}    
+
+
+}
+
+// линия
+
+.divider-line {
+
+    // flex-shrink: 0;
+    // width: 6px;
+    // height: 47px;
+    // background-color: #f0145a;
+    // margin: 0 15px;
+    // transform: skewX(-20deg);
+
+    // position: relative;
+}
+
+// .divider-line::after {
+//     // content: "/";
+//     // position: absolute;
+//     // width: 11.62px;
+//     // height: 26px;
+//     // color: #f0145a;
+
+// }
+
+
+
+
+.services-text {
+    display: flex;
+    align-items: center;
+    padding-bottom: 15px;
+    
+}
+
+

@@ -1,0 +1,147 @@
+.publications {
+    margin-top: 60px;
+    padding-bottom: 30px;
+    width: 100%;
+    
+
+    
+
+    &__link {
+        display: inline-flex; // Изменено с block на inline-flex для выравнивания стрелки
+        align-items: center;  // Выравнивает стрелку строго по центру текста
+        gap: 6px;             // Расстояние между словом и стрелкой
+        padding-top: 30px;
+        padding-bottom: 10px;
+        font-weight: 700;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 1px;
+        color: #24a3ff;
+        text-transform: uppercase;
+        text-decoration: none;
+
+        &::after {
+            content: ">";
+            line-height: 1;
+            
+        }
+
+        
+    }
+
+    &__title {
+        font-weight: 700;
+        font-size: 38px;
+        line-height: 100%;
+        background: linear-gradient(90.13deg, #F0145A 0.84%, #EF8080 99.96%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    &__list {
+        display: flex;
+        gap: 30px;
+        padding-top: 30px;
+        align-items: stretch; // Заставляет все карточки в ряду быть одинаковой высоты
+
+        @media (max-width: map-get($breakpoints, tablet-lg)) {
+            max-width: map-get($content-width, tablet-lg);
+
+         display: grid;
+         grid-template-columns: 1fr 1fr;
+
+        }
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            max-width: map-get($content-width, tablet);
+
+            display: grid;
+            grid-template-columns: 1fr;
+            
+        }
+        
+
+    } 
+
+    
+
+    .pub-card {
+        display: flex;         // Превращаем карточку во flex-контейнер
+        flex-direction: column; // Элементы внутри идут сверху вниз
+        width: 100%;           // Карточки будут делить пространство поровну
+
+        &__span {
+
+            @media (max-width: map-get($breakpoints, tablet-lg)) {
+            display: grid;
+            grid-column: span 2;
+            }
+
+            @media (max-width: map-get($breakpoints, tablet)) {
+            display: grid;
+            grid-column: span 1;
+
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            display: grid;
+            grid-column: auto;
+        }
+    }
+
+        &__image {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border-radius: 8px 8px 0 0;
+            // object-fit: cover;
+
+        }
+
+        &__content {
+            padding: 30px; // Сделали равномерный отступ со всех сторон
+            background: #ffffff;
+            border-radius: 0 0 8px 8px; // Скругление нижних углов белого блока
+            display: flex;         // Позволяет управлять внутренними блоками
+            flex-direction: column;
+            flex-grow: 1;          // Белый блок растягивается на всю оставшуюся высоту карточки
+        }
+
+        &__title {
+            padding-bottom: 15px;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 140%; // Увеличено для читабельности длинных заголовков
+            color: rgba(36, 163, 255, 1);
+        }
+
+        &__date {
+            font-weight: 700;
+            font-size: 12px;
+            line-height: 100%;
+            letter-spacing: 1px;
+            color: #b3b3ba;
+        }
+
+        &__text {
+            position: relative;
+            padding-top: 15px;
+            margin-top: 15px;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 22px;
+            color: #32323d;
+
+            &::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 4px;
+                background-color: #e6e6f0;
+            }
+        }
+    }
+}

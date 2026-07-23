@@ -1,0 +1,32 @@
+@mixin text() {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: $black;
+}
+
+@mixin headerDot() {
+     position: relative;
+     align-items: center;
+     display: flex;
+     margin-right: 18px;
+
+     &::after {
+        content: '';
+        background-color: #e6e6f0;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        display: block;
+        position: absolute;
+        left: calc(100% + 6px);
+        
+        @media (max-width: map-get($breakpoints, mobile)) {
+            content: none;
+        }
+    }
+}

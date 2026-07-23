@@ -1,0 +1,21 @@
+{
+  "name": "home-work-gulp-33",
+  "version": "1.0.0",
+  "description": "Функціональний веб-проєкт, який демонструє мої навички роботи з SCSS, верстання респонсивних дизайнів та інтеграції динамічних елементів.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-sass": "^6.0.1",
+    "sass": "^1.101.6"
+  }
+}

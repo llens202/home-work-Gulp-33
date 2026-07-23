@@ -1,0 +1,17 @@
+# Залежності (Node modules)
+node_modules/
+
+# Папка автозбірки (Gulp build)
+dist/
+
+# Системні файли macOS та Windows
+.DS_Store
+Thumbs.db
+
+# Логи помилок npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Локальні змінні оточення (якщо колись будеш використовувати)
+.env

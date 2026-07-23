@@ -1,0 +1,84 @@
+.container {
+
+    .content {
+        width: map-get($content-width, desktop-lg);
+        margin: 0 auto;
+        
+
+        @media (max-width: map-get($breakpoints, desktop)) {
+            width: map-get($content-width, desktop);
+        }
+
+        @media (max-width: map-get($breakpoints, tablet-lg)) {
+            width: map-get($content-width, tablet-lg);
+        }
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            width: map-get($content-width, tablet);
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            width: map-get($content-width, mobile);
+        }
+           
+    }
+    
+
+}
+
+.services__page-it {
+            width: map-get($services-width, desktop-lg);
+        margin: 0 auto;
+        
+
+        @media (max-width: map-get($breakpoints, desktop)) {
+            width: map-get($services-width, desktop);
+        }
+
+        @media (max-width: map-get($breakpoints, tablet-lg)) {
+            width: map-get($content-width, tablet-lg);
+        }
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            width: map-get($content-width, tablet);
+        }
+
+        @media (max-width: map-get($breakpoints, mobile)) {
+            width: map-get($content-width, mobile);
+        }
+          }
+
+ 
+          
+    
+   
+
+
+
+.partners {
+     
+
+    @media (max-width: map-get($breakpoints, mobile)) {
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+    &__container {
+        width: calc(map-get($content-width, desktop-lg) + 120px);
+        margin: 0 auto;
+        
+
+        @media (max-width: map-get($breakpoints, desktop)) {
+            width: calc(map-get($content-width, desktop) + 120px);
+        }
+
+        @media (max-width: map-get($breakpoints, tablet-lg)) {
+            width: calc(map-get($content-width, tablet-lg) + 120px);
+        }
+
+        @media (max-width: map-get($breakpoints, tablet)) {
+            width: 100%;
+        }  
+      }
+  
+}

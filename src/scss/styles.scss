@@ -1,0 +1,18 @@
+// Common
+@import "./common/variables";
+@import "./common/mixins";
+@import "./common/layout";
+@import "./common/common";
+@import "./reset";
+
+// Sections
+@import "./sections/header";
+@import "./sections/hero";
+@import "./sections/features";
+@import "./sections/services";
+@import "./sections/testimonial";
+@import "./sections/partners";
+@import "./sections/publications";
+@import "./sections/footer";
+
+
