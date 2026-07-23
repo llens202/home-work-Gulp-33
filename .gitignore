@@ -1,8 +1,6 @@
 # Залежності (Node modules)
 node_modules/
 
-# Папка автозбірки (Gulp build)
-dist/
 
 # Системні файли macOS та Windows
 .DS_Store
